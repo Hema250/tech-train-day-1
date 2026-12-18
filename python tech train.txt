@@ -1,0 +1,130 @@
+                                          DATA TYPES- DAY 1
+
+#calculate the length
+String="hema"
+count=0
+for i in String:
+    count+=1
+print(count)
+
+------------------------------------------------------
+#calculate sum of all
+list=[1,2,3,4,5]
+temp=0
+for i in range(len(list)+1):
+    temp+=1
+print("sum:",temp)
+-----------------------------------------------------
+
+#calculate the multiplication
+list=[1,2,3]
+temp=1
+for i in range(1,len(list)+1):
+    temp *= i
+print("multiply:",temp)
+----------------------------------------------------
+
+#calculate frequency
+s="banana"
+d={}
+for i in s:
+  if i in d:
+    d[i]+=1
+  else:
+    d[i]=1
+print(d)
+---------------------------------------------------
+
+#calculate count
+s="banana"
+d={}
+for i in s:
+  if i in d:
+    d[i]+=1
+  else:
+    d[i]=1
+print(d)
+
+--------------------------------------------------
+#calculate largest 
+list=[1,2,3,4,5]
+lar=list[0]
+for i in range(len(list)):
+    if list[i]>lar:
+        lar=list[i]
+print(lar)
+--------------------------------------------------
+#calculate smallest
+list=[1,2,3,4,5]
+lar=list[0]
+for i in range(len(list)):
+    if list[i]<lar:
+        lar=list[i]
+print(lar)
+------------------------------------------------
+#count the number of string is len is 2 or more
+list=['abc','xyz','aba','1221']
+count=0
+for i in list:
+    if(len(i)>=2 and i[0]==i[-1]):
+        count+=1
+print(count)
+------------------------------------------------------
+#sorted in increasing order
+
+l=[(2,5),(1,2),(4,4),(2,3),(2,1)]
+for i in range(len(l)):
+    for j in range(len(l)-1-i):
+        if l[j][1]> l[j+1][1]:
+            l[j],l[j+1]=l[j+1],l[j]
+print(l)
+
+------------------------------------------------------
+#fisrt 2 and last 2
+
+s = input("Enter a string: ")
+count = 0
+for i in s:
+    count = count + 1
+if count < 2:
+    print("")
+else:
+    print(s[0] + s[1] + s[count-2] + s[count-1])
+
+-------------------------------------------------------------
+#Write a program to swap two variables without using a temporary third variable
+a=int(input("Enter a:"))
+b=int(input("Enter b:"))
+a,b=b,a
+print("After swap")
+print(a)
+print(b)
+---------------------------------------------------------
+#check whether the number is prime
+n=int(input("Enter no:"))
+count=0
+for i in range(1,n+1):
+    if n%i==0:
+        count+=1
+if count==2:
+    print("prime")
+else:
+    print("not prime")
+---------------------------------------------------------
+#Write a program to leap
+y=2000
+if(y%4==0 and y%100!=0)or (y%400==0):
+    print("leap")
+else:
+    print("not leap")
+------------------------------------------------------
+#fibonacci
+n=5
+a=0
+b=1
+for i in range(n):
+    print(a,end=" ")
+    c=a+b
+    a=b
+    b=c
+---------------------------------------------------------
